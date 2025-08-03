@@ -8,7 +8,7 @@ describe('Layout', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [Layout]
+      imports: [Layout]
     })
     .compileComponents();
 

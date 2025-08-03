@@ -8,7 +8,7 @@ describe('LanguageSwitcher', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [LanguageSwitcher]
+      imports: [LanguageSwitcher]
     })
     .compileComponents();
 

@@ -8,7 +8,7 @@ describe('Sidebar', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [Sidebar]
+      imports: [Sidebar]
     })
     .compileComponents();
 

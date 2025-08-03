@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-portfolio',
-  standalone: false,
+  imports: [],
   templateUrl: './portfolio.html',
   styleUrl: './portfolio.scss'
 })

@@ -8,7 +8,7 @@ describe('SocialLinks', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [SocialLinks]
+      imports: [SocialLinks]
     })
     .compileComponents();
 

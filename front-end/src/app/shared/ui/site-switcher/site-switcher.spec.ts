@@ -8,7 +8,7 @@ describe('SiteSwitcher', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [SiteSwitcher]
+      imports: [SiteSwitcher]
     })
     .compileComponents();
 
